@@ -1,0 +1,37 @@
+{
+  "note": "Run train.ipynb to generate model.h5, tokenizer.pkl, and config.pkl",
+  "hyperparameters": {
+    "vocab_size": 1000,
+    "max_len": 20,
+    "embedding_dim": 64,
+    "rnn_units": 128,
+    "dropout_rate_1": 0.3,
+    "dropout_rate_2": 0.2,
+    "optimizer": "adam",
+    "loss": "sparse_categorical_crossentropy"
+  },
+  "dataset": {
+    "total_qa_pairs": 45,
+    "categories": [
+      "Angkor Wat & Temples",
+      "Food & Cuisine",
+      "Weather & Best Time",
+      "Safety & Scams",
+      "Transport & Logistics",
+      "Currency & Money",
+      "Language",
+      "Visas & Documentation",
+      "Culture & Etiquette",
+      "Nightlife & Entertainment",
+      "Shopping & Souvenirs",
+      "Hotels & Accommodation",
+      "Beaches & Islands",
+      "History & Khmer Rouge"
+    ]
+  },
+  "model_artifacts": [
+    "model.h5",
+    "tokenizer.pkl",
+    "config.pkl"
+  ]
+}
